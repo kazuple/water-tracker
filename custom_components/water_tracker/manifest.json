@@ -1,0 +1,20 @@
+{
+  "domain": "water_tracker",
+  "name": "Water Tracker",
+  "codeowners": ["@zjbennett"],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "panel_custom",
+    "persistent_notification",
+    "recorder",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/zjbennett/water-tracker",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/zjbennett/water-tracker/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

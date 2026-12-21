@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a water supply",
+        "description": "Track the monthly water usage your water provider emails you.",
+        "data": {
+          "name": "Name"
+        },
+        "data_description": {
+          "name": "Used for the sidebar panel, sensors and Energy dashboard statistics."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "A water supply with this name already exists."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Reminder",
+        "data": {
+          "reminder_day": "Reminder day"
+        },
+        "data_description": {
+          "reminder_day": "From this day of the month, a notification reminds you if last month's usage hasn't been entered."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "latest_monthly_usage": {
+        "name": "Latest monthly usage"
+      },
+      "latest_monthly_cost": {
+        "name": "Latest monthly cost"
+      },
+      "missing_months": {
+        "name": "Missing months"
+      }
+    }
+  }
+}
